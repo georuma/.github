@@ -26,6 +26,6 @@ Los proyectos demostrativos se incorporarán a medida que estén validados y aut
 
 ## Contacto
 
-Argentina · [Correo institucional](mailto:contacto.georuma@gmail.com) · [LinkedIn](https://www.linkedin.com/company/145501485) · [Instagram (@georuma.ar)](https://www.instagram.com/georuma.ar/) · [Facebook](https://www.facebook.com/1439259325940079)
+Argentina · [Web oficial](https://georuma.com) · [Correo institucional](mailto:contacto@georuma.com) · [LinkedIn](https://www.linkedin.com/company/145501485) · [Instagram (@georuma.ar)](https://www.instagram.com/georuma.ar/) · [Facebook](https://www.facebook.com/1439259325940079)
 
 **El territorio, convertido en conocimiento.**
