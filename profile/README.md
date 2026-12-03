@@ -1,5 +1,7 @@
 # GEORUMA
 
+[![GEORUMA · Inteligencia territorial](logo.svg)](https://georuma.com)
+
 **Inteligencia territorial y soluciones geoespaciales**
 
 Consultoría geoespacial orientada a transformar datos geográficos, territoriales y estadísticos en información útil para la toma de decisiones. Con base en Argentina y enfoque nacional.
